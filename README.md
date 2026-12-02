@@ -27,7 +27,7 @@
 
 <div align="center">
 
-# My Bouncing Box
+# Bouncing Box
 
 <br />
 
